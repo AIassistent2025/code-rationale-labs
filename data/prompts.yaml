@@ -1,0 +1,27 @@
+benchmarks:
+  - id: logic_syl_01
+    category: Logic
+    difficulty: Hard
+    prompt: |
+      Premise 1: All glipgloops are musical.
+      Premise 2: Some musical things are not red.
+      Question: Is it logically certain that some glipgloops are not red? Explain your reasoning step-by-step.
+    expected_logic: "No, it is not certain because the subset of 'musical things' that are not red might not include any glipgloops."
+
+  - id: finance_tax_01
+    category: Finance
+    difficulty: Medium
+    prompt: |
+      A company has a gross profit of $1,000,000. 
+      Operating expenses are 30% of gross profit. 
+      Interest expense is $50,000. 
+      The tax rate is 21%. 
+      Calculate the Net Income and provide the formula used.
+    expected_logic: "Gross Profit - Operating Expenses - Interest = EBT. EBT * (1 - Tax Rate) = Net Income."
+
+  - id: code_python_01
+    category: Coding
+    difficulty: Hard
+    prompt: |
+      Write a Python function that finds the longest palindromic substring in a given string without using any external libraries. Explain the time complexity.
+    expected_logic: "O(n^2) time complexity is expected via center expansion or dynamic programming."
