@@ -1,9 +1,6 @@
-langchain
 langchain-openai
 langchain-anthropic
+langchain-core
 python-dotenv
-pandas
 pyyaml
 streamlit
-asyncio
-aiohttp
